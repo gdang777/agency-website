@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agency name: your local automation partner</title>
+<meta name="claude:search" content="Home page design for a founder-led automation agency in Surrey and Metro Vancouver that leads with the founder and a simple regional map with Surrey at the centre. White with signal red and charcoal, Familjen Grotesk headings. Below are problems, services, process, founder, questions and a call to action.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1d1d1f;--soft:#4a4d55;--line:#e2e4e9;--pale:#f2f4f7;--red:#e5322d;--red-ink:#b81f1b;--h:'Familjen Grotesk',system-ui,sans-serif;--f:'Inter',system-ui,sans-serif;--pad:clamp(16px,4vw,40px);--ease-out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--f);overflow-x:clip}
+h1,h2,h3{margin:0;font-family:var(--h);letter-spacing:-.02em;line-height:1.05}
+h1{font-size:clamp(40px,5.6vw,72px);font-weight:700}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700}
+h3{font-size:21px;font-weight:600;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;min-height:68px}
+.brand{font:700 20px var(--h);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px #fde3e2}
+nav{margin-left:auto}nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--soft);font-weight:500;font-size:15px;transition:color 160ms ease}
+@media(hover:hover) and (pointer:fine){nav a:hover{color:var(--ink)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;font:600 16px var(--f);text-decoration:none;transition:transform 160ms var(--ease-out),background-color 160ms ease}
+.btn:active{transform:scale(.97)}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.red{background:var(--red-ink);color:#fff}
+.btn.line{border:1.5px solid var(--ink)}
+@media(hover:hover) and (pointer:fine){.btn.ink:hover{background:#000}.btn.red:hover{background:#9c1915}.btn.line:hover{background:var(--pale)}}
+.bar .btn{min-height:42px;padding:8px 18px;font-size:15px}
+@media(max-width:820px){nav{display:none}.bar .btn{margin-left:auto}}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(40px,7vw,88px)}
+.where{font-weight:600;color:var(--red-ink);margin-bottom:18px}
+.lede{font-size:19px;color:var(--soft);margin:22px 0 30px;max-width:52ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.card{position:relative;background:var(--pale);border-radius:28px;padding:clamp(18px,3vw,28px);display:grid;gap:18px}
+.who{display:flex;gap:16px;align-items:center}
+.face{width:84px;height:84px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 28px var(--h);flex:none}
+.who b{display:block;font:600 20px var(--h)}.who span{color:var(--soft);font-size:15px;line-height:1.45;display:block}
+.map{margin:0;background:#fff;border-radius:20px;border:1px solid var(--line);overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.map .land{fill:#eef0f3}.map .water{fill:#dce8f5}.map .road{stroke:#d3d7de;stroke-width:2;fill:none}
+.map .pin circle{fill:var(--red)}.map .pin .halo{fill:var(--red);opacity:.18;transform-box:fill-box;transform-origin:center}
+.map .pin text{font:600 13px var(--f);fill:var(--ink)}
+.map .home circle{fill:var(--ink)}.map .home .halo{fill:var(--ink)}
+.map figcaption{padding:10px 16px;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+@keyframes ping{from{transform:scale(.6);opacity:.35}to{transform:scale(2.2);opacity:0}}
+@keyframes drop{from{transform:translateY(-8px);opacity:0}to{transform:none;opacity:1}}
+.map .pin{animation:drop 380ms var(--ease-out) both;animation-delay:var(--d)}
+.map .home .halo{animation:ping 2.4s ease-out 900ms infinite}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+/* bands */
+.band{padding-block:clamp(56px,8vw,104px)}
+.band.sky{background:var(--pale)}
+.head{display:grid;gap:14px;max-width:640px;margin-bottom:40px}
+.head p{color:var(--soft);font-size:18px}
+.probs,.svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:860px){.probs,.svcs{grid-template-columns:1fr}}
+.prob{background:#fff;border-radius:22px;padding:26px;display:grid;gap:12px;align-content:start}
+.prob .was{color:var(--soft)}
+.prob .now{padding-top:12px;border-top:1px solid var(--line);font-weight:500}
+.prob .now::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:9px;vertical-align:1px}
+.svc{border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.svc.lead{border:2px solid var(--ink)}
+.svc .tag{align-self:flex-start;background:var(--red-ink);color:#fff;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
+.svc .for{color:var(--soft)}
+.svc ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.svc .go{margin-top:auto;font-weight:600;color:var(--red-ink);text-underline-offset:4px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:22px;right:22px;top:22px;height:2px;background:var(--line)}
+.steps li{counter-increment:s;position:relative;display:grid;gap:10px;align-content:start}
+.steps li::before{content:counter(s);width:46px;height:46px;border-radius:50%;background:#fff;border:2px solid var(--ink);display:grid;place-items:center;font:700 18px var(--h);position:relative}
+.steps p{color:var(--soft)}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps::before{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.founder{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,64px);align-items:center}
+.pic{aspect-ratio:4/5;border-radius:28px;background:var(--ink);color:#fff;display:grid;place-items:center;align-content:center;gap:8px}
+.pic b{font:700 64px var(--h)}.pic small{color:#c9ccd3}
+.txt{display:grid;gap:18px}
+blockquote{margin:0;font:600 clamp(22px,2.6vw,30px)/1.3 var(--h);border-left:4px solid var(--red);padding-left:20px}
+.txt>p{color:var(--soft)}
+.promise{display:flex;flex-wrap:wrap;gap:10px}
+.promise div{background:var(--pale);border-radius:999px;padding:8px 16px;font-weight:500;font-size:15px}
+@media(max-width:820px){.founder{grid-template-columns:1fr}.pic{max-width:340px}}
+.faq{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+@media(max-width:820px){.faq{grid-template-columns:1fr}}
+details{background:#fff;border-radius:18px;margin-bottom:12px}
+summary{cursor:pointer;padding:18px 22px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--red-ink);transition:transform 200ms var(--ease-out)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 22px 20px;color:var(--soft)}
+.cta{background:var(--ink);color:#fff;padding-block:clamp(56px,8vw,96px)}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.cta p{color:#c9ccd3;margin-top:12px;max-width:52ch}
+.cta .btn.ink{background:#fff;color:var(--ink)}
+@media(hover:hover) and (pointer:fine){.cta .btn.ink:hover{background:#eceef2}}
+footer{padding:28px 0;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+.rise{animation:drop 420ms var(--ease-out) both;animation-delay:var(--d,0ms)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.map .pin,.rise{animation:fade 300ms ease both}.map .home .halo{animation:none;opacity:0}@keyframes fade{from{opacity:0}to{opacity:1}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/"><i aria-hidden="true"></i>Agency name</a>
+    <nav aria-label="Main"><ul><li><a href="#services">Services</a></li><li><a href="#process">How we work</a></li><li><a href="#founder">About</a></li><li><a href="#faq">Questions</a></li></ul></nav>
+    <a class="btn ink" href="/contact.html">Request a call</a>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero" aria-labelledby="h1">
+<div>
+<p class="where rise">Based in Surrey, working across Metro Vancouver</p>
+<h1 id="h1" class="rise" style="--d:40ms">One local partner for the busywork that slows your business down.</h1>
+<p class="lede rise" style="--d:110ms">We set up simple automations that catch every inquiry, organise the details and handle the repeat admin, using the tools you already have. You deal with one person from the first call to the handover.</p>
+<div class="ctas rise" style="--d:170ms"><a class="btn red" href="/contact.html">Request a discovery call</a><a class="btn line" href="#services">Explore services</a></div>
+</div>
+<div class="card rise" style="--d:120ms">
+<div class="who"><div class="face" aria-hidden="true">GD</div><div><b>Gaurav Dang</b><span>Founder. Takes your first call and builds your workflow.</span></div></div>
+<figure class="map">
+<svg viewBox="0 0 440 280" role="img" aria-labelledby="mapT">
+<title id="mapT">Simplified map of Metro Vancouver, with Surrey at the centre and nearby cities marked</title>
+<rect class="water" width="440" height="280"/>
+<path class="land" d="M0 70 C60 60 90 40 140 52 C190 64 220 30 280 40 C340 50 380 30 440 36 L440 280 L0 280 Z"/>
+<path class="water" d="M0 150 C40 140 80 160 110 152 C140 144 170 170 210 164 C250 158 290 176 330 170 L330 182 C290 190 250 172 210 178 C170 184 140 160 110 168 C80 176 40 158 0 166 Z"/>
+<path class="road" d="M60 110 L200 120 L330 100 M200 120 L250 210 L360 230 M120 220 L250 210"/>
+<g class="pin" style="--d:300ms"><circle cx="70" cy="104" r="6"/><text x="82" y="100">Vancouver</text></g>
+<g class="pin" style="--d:360ms"><circle cx="170" cy="112" r="6"/><text x="150" y="134">Burnaby</text></g>
+<g class="pin" style="--d:420ms"><circle cx="300" cy="96" r="6"/><text x="312" y="92">Coquitlam</text></g>
+<g class="pin" style="--d:480ms"><circle cx="90" cy="200" r="6"/><text x="56" y="222">Richmond</text></g>
+<g class="pin" style="--d:540ms"><circle cx="150" cy="236" r="6"/><text x="128" y="258">Delta</text></g>
+<g class="pin" style="--d:600ms"><circle cx="370" cy="226" r="6"/><text x="350" y="252">Langley</text></g>
+<g class="pin home" style="--d:200ms"><circle class="halo" cx="250" cy="210" r="10"/><circle cx="250" cy="210" r="9"/><text x="266" y="206">Surrey</text></g>
+</svg>
+<figcaption>Meetings in person or on video, wherever you are in the region.</figcaption>
+</figure>
+</div>
+</section>
+
+
+  <section class="band sky" aria-labelledby="probH">
+    <div class="wrap">
+      <div class="head"><h2 id="probH">Where small teams lose time</h2><p>Most of the businesses we talk to aren't short on customers. They're short on hours to keep up with them.</p></div>
+      <div class="probs">
+        <article class="prob"><h3>Missed inquiries</h3><p class="was">Messages arrive after hours, across email, forms and social, and some never get a reply.</p><p class="now">Every inquiry lands in one place and someone is reminded to respond.</p></article>
+        <article class="prob"><h3>Repetitive administration</h3><p class="was">The same onboarding emails, reports and reminders get typed out by hand every week.</p><p class="now">Routine steps run on their own and your team checks the result.</p></article>
+        <article class="prob"><h3>Disconnected tools</h3><p class="was">Details get copied between your inbox, spreadsheets and calendar, with mistakes along the way.</p><p class="now">The tools you already pay for pass information to each other.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="services" aria-labelledby="svcH">
+    <div class="wrap">
+      <div class="head"><h2 id="svcH">Start with one problem and a clear scope</h2><p>Every engagement begins small, with a scope you agree to in writing before any work starts.</p></div>
+      <div class="svcs">
+        <article class="svc lead"><span class="tag">Best place to start</span><h3>Automation assessment</h3><p class="for">For owners who know something is slowing them down but aren't sure what to fix first.</p><ul><li>A walk-through of how work moves today</li><li>A map of the process and where time is lost</li><li>A short, prioritised list of opportunities</li><li>A recommended first pilot project</li></ul><a class="go" href="/contact.html?service=assessment">Discuss an assessment</a></article>
+        <article class="svc"><h3>Lead and inquiry workflows</h3><p class="for">For businesses that depend on responding quickly to new inquiries.</p><ul><li>Form capture and a single lead list</li><li>Routing to the right staff member</li><li>Follow-up reminders so nothing goes quiet</li><li>One defined process per pilot</li></ul><a class="go" href="/contact.html?service=lead-workflow">Discuss a lead workflow</a></article>
+        <article class="svc"><h3>Administrative automation</h3><p class="for">For teams spending hours on onboarding, reporting or internal reminders.</p><ul><li>Onboarding or reporting workflows</li><li>Scheduled reminders and summaries</li><li>A data sensitivity check first</li><li>Documentation your team can follow</li></ul><a class="go" href="/contact.html?service=administration">Discuss admin automation</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sky" id="process" aria-labelledby="procH">
+    <div class="wrap">
+      <div class="head"><h2 id="procH">How we work</h2><p>Four steps, with your sign-off before we move from one to the next.</p></div>
+      <ol class="steps">
+        <li><h3>Discover</h3><p>A short call about your business, the tools you use and what takes too much time.</p></li>
+        <li><h3>Scope</h3><p>We agree on one process, the integrations involved and how we'll know it works.</p></li>
+        <li><h3>Build and test</h3><p>We build the workflow and test it against real scenarios with you before it goes live.</p></li>
+        <li><h3>Train and hand over</h3><p>Your team learns how it runs, you own the accounts, and we agree on any ongoing support.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="founder" aria-labelledby="fH">
+    <div class="wrap founder">
+      <div class="pic" role="img" aria-label="Founder photo placeholder"><b aria-hidden="true">GD</b><small>Photo coming soon</small></div>
+      <div class="txt">
+        <h2 id="fH">You'll work with the founder</h2>
+        <blockquote>“The person on your first call is the person who builds it and hands it over.”</blockquote>
+        <p>I'm Gaurav Dang. I started Agency name to help local businesses in Surrey and across Metro Vancouver put practical automation to work without the jargon. I take on a small number of pilot clients at a time.</p>
+        <div class="promise"><div>Scope agreed in writing first</div><div>You own every account and file</div><div>A person approves anything customers see</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sky" id="faq" aria-labelledby="qH">
+    <div class="wrap faq">
+      <div class="head"><h2 id="qH">Questions before getting started</h2><p>Something else on your mind? Ask it on a discovery call.</p></div>
+      <div>
+        <details><summary>Do I need to understand AI or automation?</summary><p>No. You describe how work happens today and where it gets stuck. We'll explain any recommendation in plain language before you decide.</p></details>
+        <details><summary>Which tools do you work with?</summary><p>We start with what you already use, such as your email, forms, spreadsheets and calendar, and only suggest something new when it clearly helps.</p></details>
+        <details><summary>How big is a first project?</summary><p>Deliberately small: one defined process with agreed integrations and acceptance tests.</p></details>
+        <details><summary>Who owns the finished workflow?</summary><p>You do. Accounts, data and documentation stay with your business.</p></details>
+        <details><summary>Will automated messages go out to my customers?</summary><p>Only with your explicit approval. Many first projects keep a person in the loop for anything a customer sees.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="ctaH">
+    <div class="wrap">
+      <div><h2 id="ctaH">Talk to the person who will build it.</h2><p>A short call about where your time goes. We'll confirm whether we're a good fit and suggest one first project.</p></div>
+      <a class="btn ink" href="/contact.html">Request a discovery call</a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>Agency name, serving Surrey and Metro Vancouver</span><ul><li><a href="/contact.html">Contact</a></li><li><a href="/privacy.html">Privacy</a></li></ul></div></footer>
+
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
