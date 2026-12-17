@@ -20,11 +20,11 @@ A small, credible marketing site for a founder-led automation agency. It turns a
 
 ## Positioning
 
-Founder-led and local: the person who maps your week is the person who builds the tools and trains your staff, with in-person meetings across Metro Vancouver. Practical automation explained without AI jargon, with each project kept small and scoped up front. _(Inferred from the PRD; the founder's own angle, such as their background as a flight attendant, is to be confirmed.)_
+Founder-led and local: the person who maps your week is the person who builds the tools and trains your staff, with in-person meetings across Metro Vancouver. Practical automation explained without AI jargon, with each project kept small and scoped up front. _(Inferred from the PRD; the founder's own angle is to be confirmed.)_
 
 ## Operating Context
 
-Visitors compare a few local and online options, usually from a referral or a search. They judge the agency on clarity, the founder's credibility and how easy it is to ask a question. The agency runs about 10 hours a week alongside the founder's airline flying schedule, so promises about speed must stay modest.
+Visitors compare a few local and online options, usually from a referral or a search. They judge the agency on clarity, the founder's credibility and how easy it is to ask a question. The agency runs about 10 hours a week alongside the founder's full-time job, so promises about speed must stay modest.
 
 ## Capabilities and Constraints
 
