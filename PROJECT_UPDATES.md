@@ -1,7 +1,7 @@
 # Project updates: AI automation agency
 
 The single tracker for the agency: status, roadmap, decisions, development, training and next actions.
-**Every work thread updates this file** when it finishes a piece of work (add a log line, move a decision, tick a next action).
+**Every work thread updates this file** when it finishes a piece of work (add a log line, move a decision, tick a next action), and adds any new skill it uses to the Skills used section.
 
 _Last updated: 17 Dec 2026 (evening)_
 
@@ -163,7 +163,21 @@ Useful official links: [BC: register a sole proprietorship](https://www2.gov.bc.
 
 ---
 
-## 8. Next actions
+## 8. Skills used
+
+Every skill or design resource used in the project. **When a thread uses a new skill, it adds a row here.**
+
+| Skill | Source | Used for | First used | Install in your own Claude Code |
+|---|---|---|---|---|
+| Emil Kowalski design skills (main one: emil-design-eng) | [github.com/emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT) | Motion and polish on every home page design: easing, press feedback, hover only on mouse, reduced-motion fades | 16 Dec | `/plugin marketplace add emilkowalski/skills` then `/plugin install emil@emilkowalski` |
+| UI/UX Pro Max | [github.com/nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT) | UX checklist for the home page (led to the ticker pause and mid-page call to action); its suggested design was too generic to adopt | 17 Dec | `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill` then `/plugin install ui-ux-pro-max@ui-ux-pro-max-skill` |
+| Taste skill | [github.com/leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) (MIT) | Built the "Warm and photo-led" design: photo-first layout, copy rules, page checker (25 of 27 checks pass). Needs Node 22+ and Chrome | 17 Dec | `/plugin marketplace add Leonxlnx/taste-skill` then `/plugin install taste-skill@taste-skill` |
+| GSAP skills (GreenSock, 8 skills) | [github.com/greensock/gsap-skills](https://github.com/greensock/gsap-skills) (MIT) | Animation guidance; used for the hero photo settling in on load in the warm design | 17 Dec | `/plugin marketplace add greensock/gsap-skills` then `/plugin install gsap-skills@gsap-skills` |
+| ThreeUI (component library, not a skill) | [threeui.com](https://threeui.com) | Free MIT community components only, kept minimal; none used on the pages yet. Pro components are paid and never copied | 17 Dec | Copy individual free components with credit |
+
+---
+
+## 9. Next actions
 
 **Gaurav (this week and next)**
 - [ ] Confirm or change the proposed definition of "launched"
@@ -189,4 +203,5 @@ Useful official links: [BC: register a sole proprietorship](https://www2.gov.bc.
   - Business setup & decisions (name, domain, registration, money, legal)
   - Training (n8n, AI tools, sales skills)
   - First clients & sales (contacts, outreach, discovery calls, pilots)
+- **Skills used** (section 8) lists every skill with its source and install command; a thread that uses a new skill adds it there.
 - **Weekly check-in** (Sunday, 15 min): update status table, tick next actions, re-plan around the coming week's flights.
