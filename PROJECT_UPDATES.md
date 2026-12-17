@@ -19,7 +19,7 @@ _Last updated: 17 Dec 2026 (evening)_
 | First clients | 🔴 Not started | List 20 warm contacts (real estate, property dev, private education, local services) |
 | Budget | 🟢 C$0 of C$1,000 spent | See budget plan in section 3 |
 
-**Constraints:** ~10 hrs/week, side business alongside airline flying schedule, C$1,000 startup ceiling, free tools first. Surrey / Metro Vancouver, founder-led, English first.
+**Constraints:** ~10 hrs/week, side business alongside a full-time job, C$1,000 startup ceiling, free tools first. Surrey / Metro Vancouver, founder-led, English first.
 
 ---
 
@@ -27,7 +27,7 @@ _Last updated: 17 Dec 2026 (evening)_
 
 **Proposed definition of "launched"** (to confirm, see open decisions): a registered business, a live site on its real domain with a working inquiry form, and **one paying pilot client**. The C$5k/month figure stays a year-one aspiration, not a 3-month target.
 
-Weeks start on Monday. Each phase lists a rough split of the ~10 weekly hours. Flying weeks will slip; weeks 7 and 13 have slack built in.
+Weeks start on Monday. Each phase lists a rough split of the ~10 weekly hours. Busy work weeks will slip; weeks 7 and 13 have slack built in.
 
 ### Phase 0: Foundations and decisions (Wk 1–2, Dec 14 – Dec 27)
 _Time split: decisions 5h · training 3h · website 2h_
@@ -37,7 +37,7 @@ _Time split: decisions 5h · training 3h · website 2h_
 - [ ] Shortlist 3 brand names → check .ca/.com domains and BC name availability
 - [ ] Confirm the real agency inbox spelling
 - [ ] Pick a home page direction (start with "Warm and photo-led"), or send 2–3 sites you love
-- [ ] Write a short founder bio (pilot background, why automation) and pick a photo
+- [ ] Write a short founder bio (why automation, relevant skills) and pick a photo
 - [ ] Start n8n fundamentals course
 
 ### Phase 1: Set up the business and core skills (Wk 3–5, Dec 28 – Jan 17)
@@ -95,7 +95,7 @@ Hostinger hosting is already in place (temp site). Confirm whether it's already 
 | Date | Decision | Why |
 |---|---|---|
 | 2026-12-16 | PRD v1.0: founder-led agency for Surrey/Metro Vancouver; launch services are **automation assessment, lead/inquiry workflows, admin automation** (AI extensions custom-scoped) | Focused offer that matches current skills; no unproven claims (agents, voice) |
-| 2026-12-16 | Side business at ~10 hrs/week, C$1,000 ceiling, video and content marketing deferred | Fits flying schedule and budget |
+| 2026-12-16 | Side business at ~10 hrs/week, C$1,000 ceiling, video and content marketing deferred | Fits available time and budget |
 | 2026-12-16 | C$5k/month is an aspirational year-one target, not a 3-month goal | Traffic and conversion are unvalidated |
 | 2026-12-16 | No testimonials, logos or results until real and permitted; contact email kept off site until spelling confirmed | Credibility and accuracy |
 | 2026-12-16 | Static, self-contained website in private repo `gdang777/agency-website` | Simple, cheap, version-controlled |
@@ -106,7 +106,7 @@ Hostinger hosting is already in place (temp site). Confirm whether it's already 
 | 2026-12-17 | Lead with real photographs rather than tech effects; GSAP limited to a load-in touch (no scroll effects on service pages) | Taste skill's rule for service businesses; likely why earlier rounds felt flat |
 | 2026-12-16 | "Bold and bright" chosen for v1 home page | Picked over green v1 (now reopened, see open decisions) |
 | 2026-12-17 | Manage the project through this file plus one thread per workstream (Website, Business setup & decisions, Training, First clients/sales) | Separate channels aren't available; one file keeps everything in one place |
-| 2026-12-17 | Gaurav OK'd the tracker and 13-week roadmap (launch target mid-March 2027) | Plan fits ~10 hrs/week alongside flying |
+| 2026-12-17 | Gaurav OK'd the tracker and 13-week roadmap (launch target mid-March 2027) | Plan fits ~10 hrs/week alongside the day job |
 
 ---
 
@@ -123,7 +123,8 @@ Hostinger hosting is already in place (temp site). Confirm whether it's already 
 | Business structure | Sole proprietorship recommended to start (cheap, quick); incorporate later if revenue grows | Wk 3 |
 | Assessment price and pilot pricing | Free fit call → paid assessment; price TBD | Wk 7 |
 | n8n hosting | n8n Cloud (paid, simple) vs self-hosted (cheaper, more upkeep) | Wk 6 |
-| Inquiry response window | e.g. "within 2 business days" (must fit flying schedule) | Wk 7 |
+| Impeccable product questions | PRODUCT.md drafted from the PRD; still to confirm the founder's angle (why automation, what sets him apart) and anything wrong or missing. Paused by Gaurav, 17 Dec | Before design polish |
+| Inquiry response window | e.g. "within 2 business days" (must fit available hours) | Wk 7 |
 
 ---
 
@@ -141,6 +142,8 @@ Hostinger hosting is already in place (temp site). Confirm whether it's already 
 | 2026-12-17 | Design skills added: taste skill, GSAP skills, ThreeUI free components (minimal). Install commands shared for Gaurav's own Claude Code |
 | 2026-12-17 | Design round 4: "Warm and photo-led" built with the taste skill (cobalt on warm sand, Hanken Grotesk, free-licence stand-in photos, scroll story where each process step reveals a photo, small live automation feed, GSAP settle on load). Pushed to `designs/warm/`, first tab in the gallery. Passes 25 of 27 taste checks |
 | 2026-12-17 | Live temp site still shows the bold version until a design is picked |
+| 2026-12-17 | Impeccable design skill set up in the website repo (official pbakaus/impeccable, Apache-2.0; hooks on, doctor clean); init and any redesign wait for the brand name |
+| 2026-12-17 | Impeccable project setup (init) run for Gaurav, who uses the Claude app: draft `PRODUCT.md` in the repo from the PRD. Confirmation questions paused for now |
 | 2026-12-17 | Project tracker (this file) created and agreed |
 
 ---
@@ -174,6 +177,7 @@ Every skill or design resource used in the project. **When a thread uses a new s
 | Taste skill | [github.com/leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) (MIT) | Built the "Warm and photo-led" design: photo-first layout, copy rules, page checker (25 of 27 checks pass). Needs Node 22+ and Chrome | 17 Dec | `/plugin marketplace add Leonxlnx/taste-skill` then `/plugin install taste-skill@taste-skill` |
 | GSAP skills (GreenSock, 8 skills) | [github.com/greensock/gsap-skills](https://github.com/greensock/gsap-skills) (MIT) | Animation guidance; used for the hero photo settling in on load in the warm design | 17 Dec | `/plugin marketplace add greensock/gsap-skills` then `/plugin install gsap-skills@gsap-skills` |
 | ThreeUI (component library, not a skill) | [threeui.com](https://threeui.com) | Free MIT community components only, kept minimal; none used on the pages yet. Pro components are paid and never copied | 17 Dec | Copy individual free components with credit |
+| Impeccable (Paul Bakaus: 1 skill, 24 commands such as audit, critique, polish) | [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0) | Installed in the website repo (project scope, design hooks on, doctor check clean); its project interview (init) waits until the brand is final. Not used on any page yet. Its plugin runs a small helper on session start and after edits, which downloads a checksum-verified engine from GitHub releases | 17 Dec | `/plugin marketplace add pbakaus/impeccable` then `/plugin install impeccable@impeccable` |
 
 ---
 
@@ -185,7 +189,7 @@ Every skill or design resource used in the project. **When a thread uses a new s
 - [ ] Confirm the exact agency email address
 - [ ] Pick a design direction (look at "Warm and photo-led" first), or send 2–3 websites you love
 - [ ] Draft a founder bio (a few lines) and choose photos of you (the warm design is built around real photos)
-- [ ] Share your flying schedule pattern for Jan–Mar so the roadmap weeks can be adjusted
+- [ ] Share your work schedule pattern for Jan–Mar so the roadmap weeks can be adjusted
 
 **Claude (once the above arrive)**
 - [ ] Check name and domain availability for the shortlist
@@ -204,4 +208,4 @@ Every skill or design resource used in the project. **When a thread uses a new s
   - Training (n8n, AI tools, sales skills)
   - First clients & sales (contacts, outreach, discovery calls, pilots)
 - **Skills used** (section 8) lists every skill with its source and install command; a thread that uses a new skill adds it there.
-- **Weekly check-in** (Sunday, 15 min): update status table, tick next actions, re-plan around the coming week's flights.
+- **Weekly check-in** (Sunday, 15 min): update status table, tick next actions, re-plan around the coming week's schedule.
