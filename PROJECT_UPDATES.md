@@ -3,7 +3,7 @@
 The single tracker for the agency: status, roadmap, decisions, development, training and next actions.
 **Every work thread updates this file** when it finishes a piece of work (add a log line, move a decision, tick a next action).
 
-_Last updated: 17 Dec 2026_
+_Last updated: 17 Dec 2026 (evening)_
 
 ---
 
@@ -11,9 +11,9 @@ _Last updated: 17 Dec 2026_
 
 | Area | Status | What's next |
 |---|---|---|
-| Overall | 🟡 Week 1 of 13. Planning done, foundations starting | Lock the 5 foundation decisions below |
+| Overall | 🟡 Week 1 of 13. Tracker and roadmap agreed; foundations starting | Lock the 5 foundation decisions below |
 | Brand & domain | 🔴 Not chosen ("Agency name" placeholder) | Shortlist 3 names, check domain + BC name availability |
-| Website | 🟡 Home page v1 live on temp site; 10 design options, none picked | Pick a direction (or send 2–3 sites you love), add founder bio + photo |
+| Website | 🟡 Home page v1 (bold) live on temp site; 11 design options, newest is "Warm and photo-led"; none picked yet | Pick a direction, then add founder bio + your own photos |
 | Business setup (BC) | 🔴 Not started | Choose structure (sole proprietorship recommended), register after name is picked |
 | Training | 🟡 Some n8n practice done (local, Data Tables) | Finish n8n fundamentals, build the site's own inquiry workflow |
 | First clients | 🔴 Not started | List 20 warm contacts (real estate, property dev, private education, local services) |
@@ -31,10 +31,12 @@ Weeks start on Monday. Each phase lists a rough split of the ~10 weekly hours. F
 
 ### Phase 0: Foundations and decisions (Wk 1–2, Dec 14 – Dec 27)
 _Time split: decisions 5h · training 3h · website 2h_
+- [x] Project tracker and roadmap set up and agreed
+- [x] Design toolkit set up (Emil Kowalski, UI/UX Pro Max, taste, GSAP, ThreeUI free) and 11 home page options built
 - [ ] Confirm what "launched" means at 3 months
 - [ ] Shortlist 3 brand names → check .ca/.com domains and BC name availability
 - [ ] Confirm the real agency inbox spelling
-- [ ] Pick a home page direction, or send 2–3 sites you love
+- [ ] Pick a home page direction (start with "Warm and photo-led"), or send 2–3 sites you love
 - [ ] Write a short founder bio (pilot background, why automation) and pick a photo
 - [ ] Start n8n fundamentals course
 
@@ -99,8 +101,12 @@ Hostinger hosting is already in place (temp site). Confirm whether it's already 
 | 2026-12-16 | Static, self-contained website in private repo `gdang777/agency-website` | Simple, cheap, version-controlled |
 | 2026-12-16 | Temporary Hostinger site until launch: settled-honeydew-hummingbird-02.hostingersite.com | Real domain not chosen yet |
 | 2026-12-16 | Design work uses Emil Kowalski's design skills + UI/UX Pro Max as a checklist | Founder's preference for polished motion and UX |
+| 2026-12-17 | Added the taste skill and GreenSock's GSAP skills to the design toolkit | Taste skill gives stricter rules for service-business sites; GSAP for animation |
+| 2026-12-17 | ThreeUI: only the free MIT community components, kept minimal; paid Pro designs never copied | Licence terms; heavy 3D makes a local service look like a tech product |
+| 2026-12-17 | Lead with real photographs rather than tech effects; GSAP limited to a load-in touch (no scroll effects on service pages) | Taste skill's rule for service businesses; likely why earlier rounds felt flat |
 | 2026-12-16 | "Bold and bright" chosen for v1 home page | Picked over green v1 (now reopened, see open decisions) |
 | 2026-12-17 | Manage the project through this file plus one thread per workstream (Website, Business setup & decisions, Training, First clients/sales) | Separate channels aren't available; one file keeps everything in one place |
+| 2026-12-17 | Gaurav OK'd the tracker and 13-week roadmap (launch target mid-March 2027) | Plan fits ~10 hrs/week alongside flying |
 
 ---
 
@@ -112,7 +118,7 @@ Hostinger hosting is already in place (temp site). Confirm whether it's already 
 | Brand name | Undecided. Shortlist 3, check BC name + domain | Wk 2 |
 | Domain | .ca preferred for local trust; depends on name | Wk 2 |
 | Agency email spelling | aiautomationpartner@ vs aiauomationpartner@ (gmail). Moves to domain email later | Wk 2 |
-| Home page design | 10 options built, none feels right; likely gap is real photos/video. Gallery: https://claude.ai/artifact/NxULyVjVk7h3DM5wVA5Vh5 | Wk 2 |
+| Home page design | 11 options built. Newest, "Warm and photo-led" (cobalt on sand, real photos), opens first in the gallery: https://claude.ai/artifact/NxULyVjVk7h3DM5wVA5Vh5 | Wk 2 |
 | First niche to test | Warm intros in real estate, property development, private education, local services | Wk 5 |
 | Business structure | Sole proprietorship recommended to start (cheap, quick); incorporate later if revenue grows | Wk 3 |
 | Assessment price and pilot pricing | Free fit call → paid assessment; price TBD | Wk 7 |
@@ -132,7 +138,10 @@ Hostinger hosting is already in place (temp site). Confirm whether it's already 
 | 2026-12-17 | Design round 1: green, bold, glow, calm, calculator, local (after competitor review of adaptai.ca, syncspark.ca) |
 | 2026-12-17 | Design round 2: prompt (ask box that builds an example plan), live (dark, live example feed) |
 | 2026-12-17 | Design round 3: studio (editorial, giant type), liquid (WebGL colour, glass cards). Still no pick |
-| 2026-12-17 | Project tracker (this file) created |
+| 2026-12-17 | Design skills added: taste skill, GSAP skills, ThreeUI free components (minimal). Install commands shared for Gaurav's own Claude Code |
+| 2026-12-17 | Design round 4: "Warm and photo-led" built with the taste skill (cobalt on warm sand, Hanken Grotesk, free-licence stand-in photos, scroll story where each process step reveals a photo, small live automation feed, GSAP settle on load). Pushed to `designs/warm/`, first tab in the gallery. Passes 25 of 27 taste checks |
+| 2026-12-17 | Live temp site still shows the bold version until a design is picked |
+| 2026-12-17 | Project tracker (this file) created and agreed |
 
 ---
 
@@ -160,8 +169,8 @@ Useful official links: [BC: register a sole proprietorship](https://www2.gov.bc.
 - [ ] Confirm or change the proposed definition of "launched"
 - [ ] Send 3–5 brand name ideas
 - [ ] Confirm the exact agency email address
-- [ ] Pick a design direction, or send 2–3 websites you love
-- [ ] Draft a founder bio (a few lines) and choose a photo
+- [ ] Pick a design direction (look at "Warm and photo-led" first), or send 2–3 websites you love
+- [ ] Draft a founder bio (a few lines) and choose photos of you (the warm design is built around real photos)
 - [ ] Share your flying schedule pattern for Jan–Mar so the roadmap weeks can be adjusted
 
 **Claude (once the above arrive)**
