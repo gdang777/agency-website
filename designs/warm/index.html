@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agency name: automation setup for small businesses in Surrey and Metro Vancouver</title>
+<meta name="description" content="A founder-led studio in Surrey that sets up the tools to take repetitive admin off small business owners, then trains the team to run them.">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<meta name="theme-color" content="#e6dbc7">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="assets/ui/notify/fragment.css">
+<style>
+:root {
+  --p-bg: #e6dbc7; --p-surface: #ddd0b9; --p-ink: #062b8a; --p-muted: #3253a4;
+  --p-accent: #062b8a; --p-accent-ink: #e6dbc7; --p-action: #062b8a; --p-action-ink: #e6dbc7;
+  --p-inv-bg: #062b8a; --p-inv-surface: #153a90; --p-inv-ink: #e6dbc7; --p-inv-muted: #aab0bc;
+  --p-inv-accent: #e6dbc7; --p-inv-accent-ink: #062b8a; --p-inv-action: #e6dbc7; --p-inv-action-ink: #062b8a;
+  --font-display: "Hanken Grotesk", system-ui, sans-serif; --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400; --display-tracking: -0.03em; --display-tracking-xl: -0.038em; --ly-scale: 1;
+}
+/* hero film: the words sit in a solid inverse box at the lower left, never on the photograph itself */
+.hero__box { background: var(--bg, var(--p-inv-bg)); padding: var(--s-7); border-radius: var(--r-md); max-width: 640px; }
+.hero__fact { margin-top: var(--s-5); font-size: var(--t-small); color: var(--ink); }
+.hero__media img { will-change: transform; }
+.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-body); margin-top: var(--s-1); max-width: 52ch; }
+#services .rows__name { font-family: var(--font-display); font-size: var(--t-card, 22px); letter-spacing: var(--display-tracking); line-height: 1.2; }
+#services .rows > li { padding-block: var(--s-4); }
+.svc-panel { --p-h: 560px; background: var(--surface); }
+@media (max-width: 639px) { .svc-panel { --p-h: 300px; } }
+.about__photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-lg); display: block; }
+@media (max-width: 1023px) { .about__photo img { aspect-ratio: 4 / 3; } }
+.founder__body p + p { margin-top: var(--s-5); }
+.founder__note { color: var(--muted); font-size: var(--t-small); margin-top: var(--s-6); }
+@media (max-width: 639px) { .hero__box { padding: var(--s-5); } }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js"><link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: service. deal: hero film, nav split, close photo, footer dark, buttons block, mark arc.
+     moments: word-highlight (#why), photo-chapters (#how). GSAP: one settle of the hero photograph on load (no scroll-driven motion). -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Agency name</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#services">Services</a></div>
+      <div class="nav__item"><a class="nav__link" href="#how">Process</a></div>
+      <div class="nav__item"><a class="nav__link" href="#about">About</a></div>
+      <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#contact">Book a call</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--film" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__media hero__fill">
+        <img src="img/cafe.jpg" alt="Staff behind the counter of a busy café with tall windows and pendant lights" width="1800" height="1200" style="--ly-pos: 50% 45%; --ly-pos-phone: 45% 50%" fetchpriority="high">
+        <div class="hero__over">
+          <div class="ground-inverse hero__box">
+            <h1 id="hero-h">Automation setup for small businesses in Metro Vancouver</h1>
+            <p class="hero__lead">We find the admin that eats your week, set up the tools to handle it, and train your team to run them. One founder, start to finish.</p>
+            <div class="btn-row"><a class="btn btn--primary" href="#contact">Request a discovery call<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#how">See the process</a></div>
+            <p class="hero__fact">Based in Surrey. We meet you in person anywhere in Metro Vancouver.</p>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section statement" id="why" data-moment="word-highlight" aria-label="Why we do this">
+    <div class="wrap">
+      <p class="mo-wh__text">Most owners we talk to didn’t start a business to answer the same email forty times a week. <strong>We set up the tools that take that work off your desk</strong>, show your team how they run, and stay close enough to fix them when your business changes.</p>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap grid grid--middle">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="services-h">Services: four kinds of admin we take off your plate. <span class="muted">Built on tools you already pay for.</span></h2>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Enquiries and bookings<small>Every message answered quickly, leads sorted, and appointments booked straight into your calendar.</small></span></li>
+          <li><span class="rows__name">Quotes and invoices<small>Quotes drafted from a short form, invoices sent on time, and payment reminders that go out on their own.</small></span></li>
+          <li><span class="rows__name">Follow-ups and reviews<small>Thank-you notes, check-ins and review requests sent at the right moment, without a sticky note.</small></span></li>
+          <li><span class="rows__name">Reports and records<small>Sales, bookings and hours pulled into one weekly summary instead of three spreadsheets.</small></span></li>
+        </ul>
+      </div>
+      <div class="span-6 start-7">
+        <div class="panel svc-panel"><div class="stage stage--fade-b"><div class="at-rise fit" style="--ax:40px;--ay:calc(50% - 130px);--ay-sm:calc(100% - 200px);--fit-max:520px">
+          <div class="ui ui-notify" data-ui="notify">
+            <ul class="ui-notify__list" data-notify-list>
+              <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Booking added to your calendar<time>now</time></span><span class="ui-note__body">Thursday 10:30, kitchen quote visit</span></span></li>
+              <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Invoice reminder sent<time>6m</time></span><span class="ui-note__body">Second reminder, invoice due Friday</span></span></li>
+              <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Review request sent<time>20m</time></span><span class="ui-note__body">Two days after the job was marked done</span></span></li>
+            </ul>
+          </div>
+        </div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" data-moment="photo-chapters" aria-labelledby="how-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="how-h">The process, in four steps</h2><p>Four steps, with you deciding at each one. Nothing goes live until you’ve seen it work on your own jobs.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="img/talk.jpg" alt="Two people talking across a wooden table with a notebook, coffee and a tablet" width="1800" height="1206" loading="lazy"></figure>
+          <h3>Discover</h3>
+          <p>We sit down with you, in your shop or on a call, and walk through a normal week to find where the hours go.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="img/plan.jpg" alt="An open planning notebook and a pencil beside a cup of coffee" width="1280" height="1280" loading="lazy"></figure>
+          <h3>Scope</h3>
+          <p>You get a short written plan: what we’ll set up, which tools it uses and what it costs, before any work starts.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="img/wood.jpg" alt="A woodworker sanding a table top in a workshop" width="1800" height="1202" loading="lazy"></figure>
+          <h3>Build and test</h3>
+          <p>We build it around how you already work, then run it on real enquiries and invoices until it’s right.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="img/bakery.jpg" alt="Fresh pastries behind the glass of a bakery counter" width="1280" height="853" loading="lazy"></figure>
+          <h3>Train and hand over</h3>
+          <p>Your team learns to run it, with written steps to keep. You get back to the work you started the business for.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap grid grid--middle">
+            <div class="span-6 founder__body">
+        <div class="section-head"><h2 id="about-h">About the studio: one person, start to finish. <span class="muted">The one you meet builds it.</span></h2></div>
+        <p>Agency name is a founder-led studio in Surrey. There’s no hand-off to a junior team or an offshore desk: the person who maps your week is the one who sets up the tools and trains your staff.</p>
+        <p>That keeps projects small and focused. We take on a few businesses at a time, so you get quick answers and someone who knows your setup when you need a change later.</p>
+        <p class="founder__note">The founder’s story and photo go here once they’re ready.</p>
+      </div>
+      <div class="span-6 start-7">
+        <div class="tours__photo about__photo"><img src="img/typing.jpg" alt="Hands typing on a laptop at a dark wooden desk" width="1280" height="853" loading="lazy"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-h">
+    <div class="wrap grid">
+      <div class="span-6"><div class="section-head"><h2 id="questions-h">Questions about working with us</h2></div></div>
+      <div class="span-6 start-7">
+        <div class="faq">
+          <div class="faq__item"><h3>Do I need to be good with technology?</h3><p>No. We set everything up and train your team in plain language. If you can use email and a calendar, you can run what we build.</p></div>
+          <div class="faq__item"><h3>Will I have to change the software I use?</h3><p>Usually not. We start with the tools you already pay for and only suggest something new when it clearly saves time or money.</p></div>
+          <div class="faq__item"><h3>What happens on the discovery call?</h3><p>We ask how a normal week runs and where the repetitive work piles up. You leave with a few ideas you can use, whether or not we work together.</p></div>
+          <div class="faq__item"><h3>Is my customer data safe?</h3><p>We use reputable tools, give access only to what each step needs, and walk you through where your data lives before anything goes live.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Request a discovery call</h2><p class="t-lead">Tell us about your week. We’ll reply to find a time that suits you.</p></div>
+        <a class="btn btn--primary" href="#contact">Request a discovery call<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="img/clock.jpg" alt="Hands typing on a laptop beside a small alarm clock" width="1800" height="1202" loading="lazy" data-source="library" data-subject="time saved on admin"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-5">
+          <a class="footer__mark" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Agency name</a>
+          <address class="footer__address">Surrey, BC</address>
+        </div>
+        <div class="span-3 start-7 footer__col"><h4>Work</h4><ul><li><a href="#services">Services</a></li><li><a href="#how">Process</a></li></ul></div>
+        <div class="span-3 footer__col"><h4>Studio</h4><ul><li><a href="#about">About</a></li><li><a href="#questions">Questions</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Agency name</span>
+        <details class="credits"><summary>Photographs via Unsplash and Wikimedia Commons</summary><p>Café by Redd Angelo, conversation by Alejandro Escamilla, notebook by Hope House Press, workshop by Ian Schneider, bakery by Rhett Noonan, desk by Simon Hattinga Verschure (all CC0, Unsplash via Wikimedia Commons); laptop and clock by Shixart1985 (CC BY 2.0, Wikimedia Commons).</p></details>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="js/gsap.min.js" defer></script>
+<script>
+window.addEventListener('load', () => {
+  if (!window.gsap) return;
+  const mm = gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: no-preference)', () => {
+    const img = document.querySelector('.hero__media img');
+    if (img) gsap.fromTo(img, { scale: 1.06 }, { scale: 1, duration: 1.6, ease: 'power3.out' });
+  });
+});
+</script>
+</body>
+</html>
