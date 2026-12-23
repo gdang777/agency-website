@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'">
+<title>Discovery call preview | Agency name</title>
+<style>
+:root { color-scheme: light; --ink: #111; --blue: #2b50ff; --yellow: #ffd84d; --paper: #f6f5ef; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.5 system-ui, sans-serif; }
+header, main { max-width: 76rem; margin: auto; padding: 1rem clamp(1rem, 5vw, 4rem); }
+header { display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid; }
+a { color: inherit; text-underline-offset: .22em; }
+header a { display: inline-flex; align-items: center; min-height: 44px; }
+.brand { font-size: 1.3rem; font-weight: 850; text-decoration: none; gap: .65rem; }
+.brand::before { content: ''; width: 1.25rem; height: 1.25rem; background: var(--blue); border: 2px solid; border-radius: 5px; box-shadow: 3px 3px var(--yellow); }
+main { display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(2rem, 7vw, 6rem); }
+h1 { font-size: clamp(3rem, 6.6vw, 6rem); line-height: .97; letter-spacing: -.065em; margin: .32em 0; }
+h1 span { color: var(--blue); }
+.intro p { max-width: 32rem; }
+form { background: white; border: 2px solid; border-radius: 18px; box-shadow: 6px 6px var(--ink); padding: clamp(1.2rem, 3vw, 2.4rem); }
+h2 { margin: 0; font-size: 1.65rem; letter-spacing: -.04em; }
+.note { padding: .7rem 1rem; background: #fff3c3; border-left: 3px solid var(--ink); }
+label { display: block; font-weight: 650; margin-top: 1rem; }
+input, select, textarea { display: block; width: 100%; padding: .7rem; margin-top: .3rem; min-height: 46px; border: 1px solid #636363; border-radius: 6px; background: white; color: var(--ink); font: inherit; }
+textarea { resize: vertical; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+button { min-height: 48px; padding: .65rem 1.5rem; margin-top: 1.3rem; background: var(--yellow); color: var(--ink); border: 2px solid; border-radius: 99px; box-shadow: 3px 3px var(--ink); font: inherit; font-weight: 750; cursor: pointer; }
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  button { transition: transform 140ms cubic-bezier(.23,1,.32,1), box-shadow 140ms ease-out; }
+  button:hover { transform: translateY(-1px); }
+  button:active { transform: translate(2px,2px); box-shadow: 1px 1px var(--ink); }
+}
+#result:not(:empty) { border-left: 3px solid var(--blue); padding-left: .8rem; margin-top: 1rem; }
+@media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header><a class="brand" href="/">Agency name</a><a href="/#services">View services</a></header>
+<main>
+<section class="intro"><p>Surrey &amp; Metro Vancouver</p><h1>What takes up <span>your time?</span></h1>
+<p>Think about the last inquiry you followed up on or the report you put together by hand. Where did the work slow down?</p>
+<p>On a discovery call, we’ll walk through that process and identify one change worth testing.</p></section>
+<form id="inquiry">
+<h2>Discovery call inquiry</h2>
+<p class="note"><strong>Demo form.</strong> Use fictional details. Your entries stay on this page. Submitting the preview does not book a call.</p>
+<label for="person">Your name</label><input id="person" required maxlength="120">
+<label for="email">Email address</label><input id="email" type="email" required maxlength="254">
+<label for="business">Business name</label><input id="business" required maxlength="160">
+<label for="service">What can we help with?</label>
+<select id="service" required>
+<option value="not-sure">Help me choose a starting point</option>
+<option value="assessment">Automation assessment</option>
+<option value="lead-workflow">Lead and inquiry workflows</option>
+<option value="administration">Administrative automation</option>
+</select>
+<label for="message">What would you like to improve?</label><textarea id="message" rows="4" maxlength="2000" required></textarea>
+<button type="submit" disabled>Preview inquiry</button>
+<noscript><p>Enable JavaScript to try the preview.</p></noscript>
+<div id="result" role="status"></div>
+</form></main>
+<script>
+const form = document.querySelector('#inquiry');
+const service = document.querySelector('#service');
+const result = document.querySelector('#result');
+const requestedService = new URLSearchParams(location.search).get('service');
+if (Array.from(service.options).some(option => option.value === requestedService)) {
+  service.value = requestedService;
+}
+form.addEventListener('input', () => { result.textContent = ''; });
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  result.textContent = 'Preview complete. Your inquiry would be marked “Ready for review”. No request was sent.';
+});
+form.querySelector('button').disabled = false;
+</script>
+</body></html>
