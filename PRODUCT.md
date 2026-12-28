@@ -30,9 +30,10 @@ Visitors compare a few local and online options, usually from a referral or a se
 
 - Launch routes: Home (includes About and the process), Services, Contact, Privacy.
 - Launch services: business automation assessment (free fit call, then a paid assessment), lead and inquiry workflows, admin automation. AI extensions are custom-scoped only.
+- AI training for small businesses (added 27 Dec 2026): three-hour hands-on workshops for home services and trades, professional offices, and local shops and restaurants. Drafted, not yet delivered. Keep it off the site until the founder approves the price and wording.
 - Process: Discover, Scope, Build and test, Train and hand over.
 - Do not advertise advanced agents, voice receptionists or knowledge assistants as proven capabilities.
-- Pricing, response times and delivery promises need the founder's approval before they appear. Undecided: assessment price, pilot pricing, inquiry response window.
+- Pricing, response times and delivery promises need the founder's approval before they appear. Undecided: workshop price, assessment price, pilot pricing, inquiry response window.
 - Undecided: brand name ("Agency name" placeholder), domain (.ca preferred), agency email spelling (keep email off the site until confirmed).
 - Hosting: static site on Hostinger (temporary subdomain until launch); code in GitHub. Startup budget C$1,000, free tools first.
 - English first; other languages handled personally.
