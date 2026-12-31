@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agency name: automation for small businesses in Surrey and Metro Vancouver</title>
+<meta name="description" content="Design preview. A dark page where a 3D storm of loose paperwork sorts itself into lanes and runs on its own as you scroll.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#16131f;--night2:#221e2e;--paper:#fffdf9;--lilac:#cdc6ff;--mute:#aaa5bb;--amber:#ff5c39;--line:rgba(255,253,249,.16);--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--paper);font:400 18px/1.6 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-optical-sizing:auto;font-weight:700;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,70px)}h3{font-weight:500;font-size:22px;line-height:1.3;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid var(--paper);background:var(--paper);color:var(--night);text-decoration:none;font-weight:500;cursor:pointer;transition:transform .16s var(--ease),background-color .2s,color .2s}
+.btn:active{transform:scale(.97)}.btn.ghost{background:transparent;color:var(--paper);border-color:var(--line)}
+@media(hover:hover) and (pointer:fine){.btn:hover{background:var(--amber);border-color:var(--amber);color:var(--night)}.btn.ghost:hover{background:var(--paper);color:var(--night);border-color:var(--paper)}}
+/* nav */
+.top{position:absolute;inset:0 0 auto;z-index:5;padding-top:24px;color:var(--night)}.top .btn{background:var(--night);color:var(--paper);border-color:var(--night)}
+nav{display:flex;align-items:center;gap:32px}.mark{display:flex;align-items:center;gap:12px;font-weight:600;font-size:19px;text-decoration:none;letter-spacing:-.01em}
+.mark i{width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,var(--night) 50%,var(--amber) 50%);display:block}
+nav .links{display:flex;gap:28px;margin-left:auto}nav .links a{text-decoration:none;color:rgba(22,19,31,.72);padding:10px 0;transition:color .2s}
+@media(hover:hover) and (pointer:fine){nav .links a:hover{color:var(--night)}}
+nav .btn{min-height:44px;padding:0 20px}
+.menu{display:none;margin-left:auto;position:relative}.menu summary{list-style:none;cursor:pointer;padding:10px 0;min-width:44px;text-align:right}.menu summary::-webkit-details-marker{display:none}
+.menu ul{position:absolute;right:0;top:100%;background:var(--paper);color:var(--night);padding:10px 22px;width:230px;border-radius:14px}.menu li a{display:block;padding:12px 0;text-decoration:none}
+@media(max-width:860px){nav .links,nav>.btn{display:none}.menu{display:block}}
+/* story */
+#story{height:520vh;position:relative}#pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--lilac);color:var(--night)}
+#pin canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+
+.cap{position:absolute;z-index:2;left:max(20px,calc((100vw - 1200px)/2));width:min(540px,100% - 40px);bottom:clamp(40px,10vh,100px);opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .45s,transform .6s var(--ease),visibility 0s .45s}
+.cap.on{opacity:1;visibility:visible;transform:none;transition-delay:.1s,.1s,0s}
+.cap h1{font-size:clamp(42px,5.4vw,80px)}.cap h2{font-size:clamp(38px,4.6vw,68px)}.cap p{max-width:28em;margin-top:20px;color:#3b3550}
+.cap .k{display:inline-flex;align-items:center;gap:10px;color:#3b3550;font-size:15px;margin-bottom:22px}.cap .k b{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:24px;font-size:15px;color:#3b3550}.legend span{display:flex;align-items:center;gap:8px}.legend i{width:16px;height:11px;border-radius:2px;display:block;box-shadow:inset 0 0 0 1px rgba(22,19,31,.35)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}#pin .btn{background:var(--night);color:var(--paper);border-color:var(--night)}#pin .btn.ghost{background:transparent;color:var(--night);border-color:rgba(22,19,31,.35)}@media(hover:hover) and (pointer:fine){#pin .btn:hover{background:var(--amber);border-color:var(--amber);color:var(--night)}}
+
+.scrollhint{position:absolute;z-index:2;left:50%;bottom:26px;transform:translateX(-50%);font-size:13px;color:#3b3550;letter-spacing:.02em;transition:opacity .4s}
+/* sections */
+section{padding:clamp(90px,11vw,150px) 0;position:relative}
+.paper{background:var(--paper);color:var(--night)}.paper .btn{background:var(--night);color:var(--paper);border-color:var(--night)}
+.paper .btn.ghost{background:transparent;color:var(--night);border-color:rgba(22,19,31,.3)}
+@media(hover:hover) and (pointer:fine){.paper .btn:hover{background:var(--amber);border-color:var(--amber);color:var(--night)}}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}.head p{max-width:30em;color:#3b3550}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(22,19,31,.18)}
+.svc li{padding:30px 26px 34px 0;border-right:1px solid rgba(22,19,31,.12);display:grid;gap:14px;align-content:start}.svc li:last-child{border-right:0}
+.svc li+li{padding-left:26px}.svc .sw{width:30px;height:18px;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(22,19,31,.35)}.svc p{color:#3b3550;font-size:17px}
+.svc small{font-size:14px;color:#4f4866}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.steps li{background:var(--night2);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:12px;align-content:start;min-height:260px;transition:transform .3s var(--ease),border-color .3s}
+.steps li::before{counter-increment:s;content:counter(s);font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:52px;line-height:1;color:var(--amber)}
+.steps p{color:var(--mute);font-size:17px}
+@media(hover:hover) and (pointer:fine){.steps li:hover{transform:translateY(-4px);border-color:rgba(255,92,57,.6)}}
+.train{display:grid;grid-template-columns:5fr 7fr;gap:clamp(36px,6vw,90px);align-items:center}
+.train ul{display:grid;gap:0;border-top:1px solid rgba(22,19,31,.18)}.train li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid rgba(22,19,31,.18)}
+.train li b{font-weight:500}.train li span{color:#3b3550}
+.train .note{margin-top:20px;font-size:14px;color:#4f4866}
+.who{display:grid;grid-template-columns:7fr 5fr;gap:clamp(36px,7vw,110px);align-items:center}.who p{margin-top:22px;max-width:34em;color:#d9d5e6}
+.portrait{aspect-ratio:4/5;border-radius:24px;border:1px dashed var(--line);display:grid;place-items:center;color:var(--mute);text-align:center;padding:20%;background:radial-gradient(circle at 30% 20%,#2e2840,var(--night2))}
+.faq{display:grid;grid-template-columns:5fr 7fr;gap:clamp(36px,6vw,90px)}.faq details{border-bottom:1px solid rgba(22,19,31,.18)}
+.faq summary{list-style:none;cursor:pointer;padding:24px 40px 24px 0;font-size:21px;font-weight:500;position:relative}.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-7px;background:linear-gradient(currentColor,currentColor) center/14px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 14px no-repeat;transition:transform .25s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}.faq details p{padding:0 0 24px;color:#3b3550;max-width:36em}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,110px)}.contact p{color:#d9d5e6;max-width:30em;margin-top:20px}
+form{display:grid;gap:20px}label{display:grid;gap:6px;font-size:15px;color:var(--mute)}
+input,select,textarea{font-size:17px;width:100%;min-height:52px;padding:12px 0;background:transparent;border:0;border-bottom:1px solid rgba(243,239,230,.35);border-radius:0;color:var(--paper);transition:border-color .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--amber)}select option{color:#16131f}textarea{min-height:96px;resize:vertical}form .btn{justify-self:start}.sent{min-height:1.5em;color:var(--amber)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mute);font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+@media(max-width:860px){body{font-size:17px}.head,.train,.who,.faq,.contact{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.svc li{border-right:0;padding:26px 0!important;border-bottom:1px solid rgba(22,19,31,.12)}.steps{grid-template-columns:1fr 1fr}.train li{grid-template-columns:1fr;gap:4px}.portrait{max-width:340px}}
+@media(max-width:560px){.svc,.steps{grid-template-columns:1fr}.steps li{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01s!important}}
+#training,#questions{background:var(--lilac)}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script>(function(){var g=false;try{g=window.parent!==window&&!!window.parent.document.getElementById('view')}catch(e){}if(g)return;var a=document.createElement('a');a.href="https://claude.ai/artifact/NxULyVjVk7h3DM5wVA5Vh5";a.textContent='\u2190 All designs';a.setAttribute('style','position:fixed;left:16px;bottom:16px;z-index:99999;font:600 14px/1 system-ui,sans-serif;background:#111;color:#fff;padding:12px 16px;border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.25)');document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(a)})})();</script>
+</head><body>
+<div class="top" id="top"><nav class="w" aria-label="Main"><a class="mark" href="#top"><i aria-hidden="true"></i>Agency name</a>
+<div class="links"><a href="#services">Services</a><a href="#training">Training</a><a href="#process">Process</a><a href="#about">About</a></div>
+<a class="btn" href="#contact">Book a call</a>
+<details class="menu"><summary>Menu</summary><ul><li><a href="#services">Services</a><li><a href="#training">Training</a><li><a href="#process">Process</a><li><a href="#about">About</a><li><a href="#contact">Book a call</a></ul></details></nav></div>
+<main>
+<div id="story"><div id="pin">
+ <div class="cap on"><p class="k"><b></b>Automation for small businesses in Surrey and Metro Vancouver</p><h1>Your week, in a thousand pieces</h1><p>Enquiries, invoices, bookings and reports. Each one small, all of them yours. Scroll to see what we do with them.</p></div>
+ <div class="cap"><h2>Most of it is the same few jobs</h2><p>We sit with you for a normal week and sort the loose ends into the handful of tasks that repeat.</p>
+  <div class="legend"><span><i style="background:#ff5c39"></i>Enquiries</span><span><i style="background:#ffd23f"></i>Invoices</span><span><i style="background:#fffdf9"></i>Bookings</span><span><i style="background:#16131f"></i>Reports</span></div></div>
+ <div class="cap"><h2>So we set them to run on their own</h2><p>Tools you already pay for, connected so the repeat work moves by itself. You still approve anything a customer sees.</p></div>
+ <div class="cap last"><h2>And you get your week back</h2><p>The repeat work runs in the background, so evenings and weekends stay yours.</p><div class="acts"><a class="btn" href="#contact">Book a discovery call</a><a class="btn ghost" href="#services">See the services</a></div></div>
+ <p class="scrollhint" id="hint" aria-hidden="true">Scroll</p>
+</div></div>
+
+<section class="paper" id="services"><div class="w">
+ <div class="head"><h2>Four kinds of work we take off your desk</h2><p>Every project starts small: one process, scoped and priced before any work begins, built on tools you already use where we can.</p></div>
+ <ul class="svc">
+  <li><span class="sw" style="background:#ff5c39"></span><h3>Enquiries and leads</h3><p>Every message captured, sorted and answered quickly, with the right person told to follow up.</p></li>
+  <li><span class="sw" style="background:#ffd23f"></span><h3>Quotes and invoices</h3><p>Quotes drafted from a short form, invoices sent on time and reminders that go out on their own.</p></li>
+  <li><span class="sw" style="background:#fffdf9"></span><h3>Bookings and follow-ups</h3><p>Appointments straight into your calendar, reminders the day before and a thank-you after.</p></li>
+  <li><span class="sw" style="background:#16131f"></span><h3>Reports and records</h3><p>Sales, bookings and hours pulled into one short weekly summary instead of three spreadsheets.</p></li>
+ </ul>
+</div></section>
+
+<section id="process"><div class="w">
+ <div class="head"><h2>How a project runs</h2><p style="color:var(--mute)">Four steps, with you deciding at each one. Nothing goes live until you have seen it work on your own jobs.</p></div>
+ <ol class="steps">
+  <li><h3>Discover</h3><p>We walk through a normal week with you, in person or on a call, and find where the hours go.</p></li>
+  <li><h3>Scope</h3><p>A short written plan: what we set up, which tools it uses and what it costs.</p></li>
+  <li><h3>Build and test</h3><p>We build around how you already work and run it on real jobs until it is right.</p></li>
+  <li><h3>Train and hand over</h3><p>Your team learns to run it, with written steps to keep.</p></li>
+ </ol>
+</div></section>
+
+<section class="paper" id="training"><div class="w train">
+ <div><h2>Or learn to do it yourself</h2><p style="margin-top:22px;color:#3b3550;max-width:30em">Hands-on AI workshops for small teams. Bring your laptops and your real work, and leave with prompts and habits you will use on Monday.</p><div class="acts"><a class="btn" href="#contact">Ask about a workshop</a></div></div>
+ <div><ul>
+  <li><b>Format</b><span>A half-day session at your place of work, for a small team on their own laptops.</span></li>
+  <li><b>What you practise</b><span>Writing emails, quotes and posts faster; summarising documents; planning the week.</span></li>
+  <li><b>Built for</b><span>Trades and home services, professional offices, and local shops and restaurants.</span></li>
+  <li><b>You leave with</b><span>A short playbook of prompts made for your business.</span></li>
+ </ul><p class="note">Sample copy for this design preview. Workshop details and pricing are still being finalised.</p></div>
+</div></section>
+
+<section id="about"><div class="w who">
+ <div><h2>One person, start to finish</h2><p>Agency name is founder-led and based in Surrey. The person who maps your week is the person who builds the tools and trains your team, so nothing gets lost in a hand-off.</p><p>The founder’s story and photo go here once they are ready.</p></div>
+ <div class="portrait">Founder portrait goes here</div>
+</div></section>
+
+<section class="paper" id="questions"><div class="w faq">
+ <h2>Questions owners ask first</h2>
+ <div>
+  <details open><summary>Do I need to be good with technology?</summary><p>No. We set everything up and explain it in plain language. If you can use email and a calendar, you can run what we build.</p></details>
+  <details><summary>Will I have to change the software I use?</summary><p>Usually not. We start with the tools you already pay for and only suggest something new when it clearly saves time or money.</p></details>
+  <details><summary>What happens on the discovery call?</summary><p>We ask how a normal week runs and where the repeat work piles up. You leave with a few ideas, whether or not we work together.</p></details>
+  <details><summary>Is my customer data safe?</summary><p>We use reputable tools, give each step only the access it needs, and show you where your data lives before anything goes live.</p></details>
+ </div>
+</div></section>
+
+<section id="contact"><div class="w contact">
+ <div><h2>Tell us what eats your week</h2><p>A sentence or two is enough to start. We will reply to find a time that suits you.</p></div>
+ <form id="enquiry"><label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+ <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+ <label for="f-why">What are you interested in?<select id="f-why" name="why"><option>Automating part of my week</option><option>An AI workshop for my team</option><option>Not sure yet</option></select></label>
+ <label for="f-msg">What takes the most time?<textarea id="f-msg" name="msg"></textarea></label>
+ <button class="btn" type="submit">Send</button><p class="sent" id="sent" role="status"></p></form>
+</div></section>
+</main>
+<footer><div class="w"><span>Agency name · Surrey, BC</span><span>Design preview with sample copy</span></div></footer>
+
+<script>
+document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();e.target.reset();document.getElementById('sent').textContent='This is a design preview, so nothing was sent.'});
+document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+const story=document.getElementById('story'),caps=[...document.querySelectorAll('.cap')],hint=document.getElementById('hint');
+window.storyP=()=>Math.max(0,Math.min(1,-story.getBoundingClientRect().top/(story.offsetHeight-innerHeight)));
+const cap=()=>{const p=window.storyP(),i=p<.16?0:p<.4?1:p<.66?2:3;caps.forEach((c,j)=>c.classList.toggle('on',j===i));hint.style.opacity=p>.03?0:1};
+addEventListener('scroll',cap,{passive:true});cap();
+</script>
+<script type="module">
+import * as THREE from 'three';
+const pin=document.getElementById('pin'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+try{
+ const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,1.75));R.outputColorSpace=THREE.SRGBColorSpace;
+ R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
+ pin.prepend(R.domElement);R.domElement.setAttribute('aria-hidden','true');
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,90);
+ // soft studio light for reflections
+ const st=new THREE.Scene();st.background=new THREE.Color(0x4a4470);const panel=(w,h,x,y,z,i)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(0xffffff).multiplyScalar(i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);st.add(m)};panel(14,3,0,9,-6,4);panel(3,12,-10,5,3,2.5);panel(6,6,8,7,6,1.6);
+ sc.environment=new THREE.PMREMGenerator(R).fromScene(st,.03).texture;
+ sc.add(new THREE.HemisphereLight(0xffffff,0x8a80d8,.55));
+ const key=new THREE.DirectionalLight(0xfff6ea,2.6);key.position.set(-5,11,6);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-10,right:10,top:10,bottom:-10,near:1,far:40});key.shadow.radius=6;key.shadow.normalBias=.02;sc.add(key);
+ const floor=new THREE.Mesh(new THREE.PlaneGeometry(90,90),new THREE.ShadowMaterial({color:0x3a2f8a,opacity:.28}));floor.rotation.x=-Math.PI/2;floor.position.y=-.02;floor.receiveShadow=true;sc.add(floor);
+ const COLS=[0xff5c39,0xffd23f,0xfffdf9,0x1d1928].map(c=>new THREE.Color(c)),PAPER=new THREE.Color(0xfffdf9);
+ const N=616,geo=new THREE.BoxGeometry(.9,.03,.62);geo.translate(0,.015,0);
+ const mat=new THREE.MeshPhysicalMaterial({roughness:.5,clearcoat:.4,clearcoatRoughness:.35,envMapIntensity:.35});
+ const mesh=new THREE.InstancedMesh(geo,mat,N);mesh.castShadow=mesh.receiveShadow=true;mesh.frustumCulled=false;sc.add(mesh);
+ const rnd=i=>{const x=Math.sin(i*127.1+3.7)*43758.5453;return x-Math.floor(x)};
+ const per=[0,0,0,0],L=N/4;
+ const C=[...Array(N)].map((_,i)=>{const cat=i%4,k=per[cat]++;const a=rnd(i)*Math.PI*2,r=Math.sqrt(rnd(i+7))*4.2;
+  return{cat,k,ax:Math.cos(a)*r,az:Math.sin(a)*r*.75,ay:.5+rnd(i+2)*2.6,rx:rnd(i+3)*6.3,ry:rnd(i+4)*6.3,rz:rnd(i+5)*6.3,sx:(rnd(i+6)-.5)*1.2,sy:(rnd(i+8)-.5)*1.2,ph:rnd(i+11)*6.3,lag:rnd(i+13)*.14}});
+ const cl=t=>Math.max(0,Math.min(1,t)),ease=t=>t*t*(3-2*t),lerp=(a,b,t)=>a+(b-a)*t;
+ const o=new THREE.Object3D(),col=new THREE.Color();
+ let W,H,mob=false;const size=()=>{W=pin.clientWidth;H=pin.clientHeight;mob=W<=820;R.setSize(W,H,false);cam.aspect=W/H;cam.fov=mob?44:32;
+  if(mob)cam.setViewOffset(W,H,0,H*.14,W,H);else cam.setViewOffset(W,H,-W*.2,0,W,H);cam.updateProjectionMatrix()};size();
+ const ptr=new THREE.Vector2(),pt=new THREE.Vector2();
+ addEventListener('pointermove',e=>{if(e.pointerType==='mouse')ptr.set(e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1)},{passive:true});
+ let p=window.storyP(),seen=true,run=0;const T0=performance.now();
+ const frame=now=>{run=0;const t=calm?0:(now-T0)/1000;p+=(window.storyP()-p)*(calm?1:.1);pt.lerp(ptr,.05);
+  const sortT=ease(cl((p-.14)/.22)),runT=ease(cl((p-.42)/.2)),doneT=ease(cl((p-.68)/.18));
+  // camera: low and close for the pile, higher for the trays and the week
+  const cy=lerp(lerp(6.2,8.4,sortT),15,doneT),cz=lerp(lerp(12.5,12,sortT+runT*.0),11,doneT);
+  cam.position.set(pt.x*.9+lerp(-1.5,0,doneT),cy-pt.y*.5,cz*(mob?1.55:1));cam.lookAt(0,lerp(1.3,.4,sortT)*(1-doneT),lerp(0,-.6,doneT));
+  for(let i=0;i<N;i++){const c=C[i];
+   // the pile: paper tumbling in the air above a messy heap
+   const sp=t*.25+c.ph,bob=Math.sin(sp)*.25;let x=c.ax+Math.sin(sp*.4)*.2,y=c.ay+bob,z=c.az,rx=c.rx+t*c.sx*.4,ry=c.ry+t*c.sy*.4,rz=c.rz;
+   // sorted: four neat stacks, one per kind of job
+   const s=ease(cl((sortT-c.lag)/(1-c.lag)));const tx=(c.cat-1.5)*1.45,ty=c.k*.021,tz=0;
+   x=lerp(x,tx,s);y=lerp(y,ty,s);z=lerp(z,tz,s);rx=lerp(rx,0,s);ry=lerp(ry,(rnd(i+21)-.5)*.12,s);rz=lerp(rz,0,s);
+   // running: each stack deals itself out along its own lane, on a loop
+   if(runT>0){const span=11,u=((c.k/L)*span+t*(.55+c.cat*.07))%span,lz=(c.cat-1.5)*1.25,lx=-span/2+u,lift=Math.max(0,Math.sin(u/span*Math.PI))*.0;
+    const e2=ease(cl((runT-c.lag*.6)/(1-c.lag*.6)));x=lerp(x,lx,e2);y=lerp(y,0,e2);z=lerp(z,lz,e2);ry=lerp(ry,0,e2)}
+   // done: a tidy week, seven days of neatly filed squares
+   if(doneT>0){const d=i%7,j=Math.floor(i/7),gx=(d-3)*1.22+((j%4)-1.5)*.27,gz=(Math.floor(j/4)-10.5)*.33;
+    const ed=ease(cl((doneT-c.lag*.5)/(1-c.lag*.5)));x=lerp(x,gx,ed);y=lerp(y,0,ed);z=lerp(z,gz*.98,ed);rx=lerp(rx,0,ed);ry=lerp(ry,0,ed);rz=lerp(rz,0,ed);
+    o.scale.set(lerp(1,.27,ed),1,lerp(1,.46,ed))}else o.scale.set(1,1,1);
+   o.position.set(x,y,z);o.rotation.set(rx,ry,rz);o.updateMatrix();mesh.setMatrixAt(i,o.matrix);
+   col.copy(PAPER).lerp(COLS[c.cat],Math.min(1,sortT*1.25));if(doneT>0)col.lerp(i%7>4?COLS[0]:PAPER,doneT*.85);mesh.setColorAt(i,col)}
+  mesh.instanceMatrix.needsUpdate=true;mesh.instanceColor.needsUpdate=true;R.render(sc,cam);
+  if(seen&&!calm&&!document.hidden)go()};
+ const go=()=>{if(!run)run=requestAnimationFrame(frame)};
+ addEventListener('resize',()=>{size();go()});if(calm)addEventListener('scroll',go,{passive:true});
+ new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)go()}).observe(pin);document.addEventListener('visibilitychange',go);go();
+}catch(e){console.error(e);document.getElementById('story').style.height='100svh'}
+</script>
+</body></html>
